@@ -1,0 +1,16 @@
+SWYNEX TASK 02 - VALIDATION EXECUTION LOG
+Input: data/processed/retail-sales-clean.csv (derived from supplied Task 02 raw CSV using documented Task 01 rules)
+
+T01 Normal input: PASS
+  Observed: 483 accepted rows; 39 returned; net sales=699180.00; gross profit=244662.88
+  Expected: 483 accepted rows; 39 returned; net sales=699180.00; gross profit=244662.88
+
+T02 Empty input: PASS
+  Observed: ValueError: Input dataset is empty.
+  Expected: ValueError: Input dataset is empty.
+
+T03 Constraint violation: PASS
+  Observed: ValueError: returned must contain only 0 or 1.
+  Expected: ValueError when returned flag is not 0 or 1.
+
+Overall: ALL TESTS PASSED
