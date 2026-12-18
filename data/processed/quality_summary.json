@@ -1,0 +1,17 @@
+{
+  "raw_input_rows": 525,
+  "exact_duplicate_rows_removed": 25,
+  "rows_after_deduplication": 500,
+  "quarantined_unique_rows": 17,
+  "accepted_clean_rows": 483,
+  "accepted_returned_rows": 39,
+  "accepted_non_returned_rows": 444,
+  "invalid_date_rows_after_deduplication": 10,
+  "missing_unit_price_rows_after_deduplication": 8,
+  "net_sales_source_units": 699180.0,
+  "cost_source_units": 454517.12,
+  "gross_profit_source_units": 244662.88,
+  "overall_gross_margin_pct": 34.99,
+  "overall_return_rate_pct": 8.07,
+  "currency": "Not specified in supplied data dictionary; values are reported in source units."
+}
