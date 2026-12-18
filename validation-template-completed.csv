@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,483 accepted rows; 39 returned; net sales=699180.00; gross profit=244662.88,483 accepted rows; 39 returned; net sales=699180.00; gross profit=244662.88,PASS,Executed against Task 01 cleaned CSV; see logs/validation_results.txt and workbook Validation sheet.
+T02,Missing or empty input,Empty input is rejected with ValueError: Input dataset is empty.,ValueError: Input dataset is empty.,PASS,Executed with an empty DataFrame; see logs/validation_results.txt.
+T03,Constraint violation,"A returned flag outside {0,1} is rejected with ValueError.",ValueError: returned must contain only 0 or 1.,PASS,Executed using a clearly synthetic test row with returned=2; see logs/validation_results.txt.
